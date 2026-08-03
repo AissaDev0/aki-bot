@@ -1,20 +1,20 @@
-# 🤖 Aki — Bot de Discord con personalidad
+# Aki — Bot de Discord con personalidad
 
-Bot de Discord en **Python** (`discord.py`) con una personalidad de aprendiz curioso. Incluye sistema de niveles/XP, economía virtual, minijuegos, moderación y conversación con IA vía una API compatible con OpenAI.
+Bot de Discord en **Python** (discord.py) con una personalidad de aprendiz curioso. Incluye sistema de niveles y XP, economía virtual, minijuegos, moderación y conversación con IA mediante una API compatible con OpenAI.
 
 ---
 
-## ✨ Características
+## Qué incluye
 
-- 🧠 **Conversación con IA**: personalidad "aprendiz curioso" usando una API de inferencia compatible con OpenAI (sin emojis en las respuestas).
-- 📈 **Sistema de niveles y XP**: los usuarios ganan XP por mensajes con cooldown.
-- 💰 **Economía virtual**: recompensa diaria (`!diario`), tienda de títulos/roles y saldo (`!tienda`).
-- 🎮 **Minijuegos interactivos**: ahorcado (`!ahorcado`), trivia con botones (`!trivia`) y duelo RPG por turnos (`!duelo`).
-- 🛡️ **Moderación**: comandos `!kick`, `!ban`, `!warn` con registro en base de datos.
-- 🗂️ **Memoria persistente**: recuerda hechos del usuario y respuestas aprendidas.
-- 🚫 **Zero emojis**: todas las respuestas generadas (embeds, errores, texto IA) contienen exactamente 0 emojis.
+- Conversación con IA: personalidad "aprendiz curioso" usando una API de inferencia compatible con OpenAI (sin emojis en las respuestas).
+- Sistema de niveles y XP: los usuarios ganan XP por mensajes con cooldown.
+- Economía virtual: recompensa diaria, tienda de títulos y roles, y saldo.
+- Minijuegos interactivos: ahorcado, trivia con botones y duelo RPG por turnos.
+- Moderación: comandos de kick, ban y warn con registro en base de datos.
+- Memoria persistente: recuerda hechos del usuario y respuestas aprendidas.
+- Restricción "zero emojis": todas las respuestas generadas contienen exactamente 0 emojis.
 
-## 🚀 Instalación
+## Instalación
 
 ```bash
 # 1. Clona el repositorio
@@ -36,7 +36,7 @@ cp .env.example .env
 python main.py
 ```
 
-## ⚙️ Configuración (`.env`)
+## Configuración (`.env`)
 
 | Variable | Descripción |
 |----------|-------------|
@@ -45,7 +45,7 @@ python main.py
 | `API_BASE_URL` | URL base de inferencia. |
 | `API_MODEL` | Modelo de LLM a usar. |
 
-## 🗂️ Estructura
+## Estructura
 
 ```
 main.py               # Punto de entrada
@@ -67,11 +67,11 @@ utils/
 prompts/              # Prompts del sistema de personalidad
 ```
 
-## ⚠️ Seguridad
+## Seguridad
 
-- El archivo `.env` **no** se sube (está en `.gitignore`).
+- El archivo `.env` no se sube (está en `.gitignore`).
 - El token y la API key se leen siempre desde variables de entorno.
 
 ---
 
-**Hecho con ❤️ por [AissaDev0](https://github.com/AissaDev0)**
+Hecho por Aissa Dev
