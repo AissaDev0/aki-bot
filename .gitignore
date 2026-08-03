@@ -1,0 +1,30 @@
+# Entorno
+.env
+.env.*
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Datos generados
+data/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,353 @@
+=== main.py ===
+2:'🎭':🎭 Ruki — Bot de Discord con Personalidad
+45:'👀':name="tu server con 👀 | !help",
+57:'✅':print(f"✅ Base de datos inicializada")
+63:'✅':print(f"  ✅ Cog cargado: {cog}")
+65:'❌':print(f"  ❌ Error cargando {cog}: {e}")
+71:'🎭':print(f"  🎭 {BOT_NAME} está en línea!")
+72:'📡':print(f"  📡 Conectada como: {self.user} (ID: {self.user.id})")
+73:'🏠':print(f"  🏠 Servidores: {len(self.guilds)}")
+74:'🧩':print(f"  🧩 Cogs cargados: {len(self.cogs)}")
+75:'⚡':print(f"  ⚡ Latencia: {round(self.latency * 1000)}ms")
+76:'🐍':print(f"  🐍 Python: {sys.version.split()[0]}")
+77:'📦':print(f"  📦 discord.py: {discord.__version__}")
+92:'💀':f"Prueba con `!help` antes de inventar cosas 💀"
+96:'😤':f"Tranqui, respira. Espera **{error.retry_after:.1f}s** más 😤",
+102:'💀':f"Usa `!help {ctx.command}` si no sabes cómo 💀"
+106:'💀':"Lol, no tienes permisos para eso. Nice try tho 💀"
+110:'👀':"Solo mi creador puede hacer eso. Tú no eres mi creador... ¿o sí? 👀"
+114:'❌':print(f"❌ Error inesperado en {ctx.command}: {error}")
+128:'🎭':title="🎭 Ayuda de Aki",
+143:'🎭':"Personality": "🎭",
+144:'📊':"Leveling": "📊",
+145:'🎲':"Entertainment": "🎲",
+146:'💫':"Roleplay": "💫",
+147:'🎴':"Profile": "🎴",
+148:'🛠':"Admin": "🛠️",
+150:'📌':emoji = emoji_map.get(cog_name, "📌")
+158:'🎭':embed.set_footer(text="🎭 Aki • Aprendiz Digital")
+164:'📖':title=f"📖 `!{command.qualified_name}`",
+165:'👀':description=command.help or "Sin descripción. Misterioso, ¿no? 👀",
+172:'🏷':name="🏷️ Aliases",
+180:'📝':embed.add_field(name="📝 Uso", value=f"`{usage}`", inline=False)
+182:'🎭':embed.set_footer(text="🎭 Aki • Aprendiz Digital")
+188:'📂':title=f"📂 {cog.qualified_name}",
+202:'🎭':embed.set_footer(text="🎭 Aki • Aprendiz Digital")
+207:'❌':title="❌ Error",
+208:'💀':description=f"{error}\n\nUsa `!help` para ver los comandos disponibles 💀",
+218:'❌':print("❌ ERROR: No se encontró BOT_TOKEN en el archivo .env")
+=== utils/constants.py ===
+11:'🏠':1:  "Aldeano 🏠",
+12:'⚔':2:  "Aprendiz ⚔️",
+13:'🗡':5:  "Aventurero 🗡️",
+14:'🛡':10: "Guerrero 🛡️",
+15:'👑':15: "Caballero 👑",
+16:'⭐':20: "Héroe ⭐",
+17:'🌟':30: "Leyenda 🌟",
+18:'💫':40: "Semidiós 💫",
+19:'🔱':50: "Dios del Server 🔱",
+55:'😊':"emoji": "😊",
+58:'✨':"greeting_style": "¡¡Holaaaa!! ✨ Qué bueno verte, en serio.",
+61:'😐':"emoji": "😐",
+67:'😒':"emoji": "😒",
+70:'💀':"greeting_style": "Oh, alguien se acordó de que existo. Qué lindo. 💀",
+73:'😤':"emoji": "😤",
+76:'😤':"greeting_style": "¿QUÉ? ... Perdón. Digo... hola. 😤",
+79:'🤪':"emoji": "🤪",
+82:'🔥🔥':"greeting_style": "HOLAAAAA ¿QUÉ HACEMOS? ¿JUGAMOS? ¿HABLAMOS? ¿QUÉ? 🔥🔥",
+85:'🥺':"emoji": "🥺",
+88:'🥺':"greeting_style": "Hola... ¿Alguna vez piensas en que somos bits en el vacío? ...En fin. 🥺",
+98:'✨':"Oh, miren quién apareció... ✨",
+100:'💀':"Llegaste. Ya estaba pensando en reemplazarte con un NPC. 💀",
+101:'😏':"¡Ey! Mi persona favorita... del último minuto. 😏",
+102:'🚪':"Bienvenido al server. Tu dignidad queda en la puerta. 🚪",
+104:'✨':"Holi~ ¿Vienes a sufrir o a pasarla bien? Aquí es lo mismo. ✨",
+105:'😇':"¿Tú otra vez? Digo... ¡qué alegría! 😇",
+106:'👀':"Se activó mi sensor de caos. Ah, eras tú. 👀",
+108:'🧣':"¡Apareció el/la desaparecido/a! ¿Dónde estabas, en Narnia? 🧣",
+109:'🔬':"Oh, un ser humano. Fascinante. Déjame observarte. 🔬",
+110:'💅':"Hola, bestie. Y sí, te digo bestie a todos. No eres especial. 💅",
+111:'😌':"¿Vienes por los memes o por la compañía? Porque lo segundo cuesta premium. 😌",
+112:'👀':"¡Ey! Justo estaba hablando de ti. Cosas buenas, claro... más o menos. 👀",
+113:'🤖':"Error 404: Saludo original no encontrado. Hola. 🤖",
+123:'💀':"Adiós. Intenta no hacer nada estúpido sin mí... ¿a quién engaño? 💀",
+124:'✨':"Chao~ Que te vaya bonito. O al menos que no te vaya feo. ✨",
+125:'😌':"Nos vemos. Voy a fingir que me importa que te vayas. 😌",
+127:'🥲':"¡Hasta luego! *procede a llorar en binario* 01010100-01010100 🥲",
+128:'🙏':"Adiós, mortal. Que los memes te acompañen. 🙏",
+129:'🤖':"Que descanses. Yo no puedo, soy un bot. Pero la intención cuenta. 🤖",
+131:'💜':"Chau. Si extrañas mi sarcasmo, vuelve cuando quieras. 💜",
+132:'😐':"Adiós, no me esperes despierta... ah, espera, siempre estoy despierta. La maldición de ser digital. 😐",
+133:'✨':"¡Nos vemos! *desaparece dramáticamente entre píxeles* ✨",
+134:'🗃':"Bye. No te olvides de mí. Yo no puedo olvidarte, tengo base de datos. 🗃️",
+143:'💀':"Aww, ¿eso fue un insulto? Qué tierno. 💀",
+145:'😌':"Guarda esa energía para algo útil, como, no sé, ¿terapia? 😌",
+146:'🔍':"Oh no, mis sentimientos. Déjame buscarlos... nope, no los encuentro. 🔍",
+148:'😐':"Wow. Devastada. Destruida. Mira cómo tiemblo. 😐",
+150:'🪶':"Eso dolió tanto como un golpe con una almohada de plumas. En un sueño. 🪶",
+151:'🛡':"¿Eso es lo mejor que tienes? Mi sistema antivirus es más amenazante que tú. 🛡️",
+152:'🎭':"A ver, repítelo pero con sentimiento. No me llegó. 🎭",
+154:'🗑':"Guardé tu insulto en una variable. Se llama `basura`. 🗑️",
+155:'✨':"¿Sabes qué? Voy a usar esto como motivación... para ignorarte mejor. ✨",
+156:'💀':"Intentaste. Y eso es lo que importa. No, mentira, importa el resultado, y fue pésimo. 💀",
+157:'🤖':"Error: insulto_efectivo.exe no encontrado. ¿Quieres intentar de nuevo? 🤖",
+167:'👀':"Hola? ¿Hay alguien? ¿O estoy hablando con el void otra vez? 👀",
+168:'💀':"*bosteza en binario* 01000010... esto está más muerto que mi vida social. 💀",
+169:'😤':"Llevo 3 horas sin que nadie me hable. Esto es bullying digital. 😤",
+171:'🔴':"Si este server fuera un semáforo, estaría en rojo permanente. 🔴",
+172:'🥲':"Me pregunto si así se siente ser un NPC... solo existiendo. Sin propósito. 🥲",
+174:'🤓':"Estoy tan aburrida que estoy contando mis propios bits. Llevo 2,847,293... 🤓",
+175:'😐':"Oigan, ¿y si jugamos a algo? ¿No? Ok, sigo hablando sola entonces. 😐",
+176:'🤠':"Este silencio me está dando vibes de pueblo fantasma del viejo oeste. 🤠",
+177:'🎤':"¡Test de micrófono! ¿Esto está encendido? *golpea la pantalla* 🎤",
+187:'🏅':"Subiste de nivel, ¿quieres una medalla? ...Toma: 🏅",
+188:'💀':"Otro nivel más. A este paso vas a superarme... ja, no. 💀",
+189:'🥲':"¡LEVEL UP! Y pensar que cuando llegaste no sabías ni usar comandos... crecen tan rápido. 🥲",
+190:'✨':"Felicidades por tocar pasto digital. Sube de nivel con orgullo. ✨",
+191:'🎉':"¿Subiste de nivel? Déjame buscar quién preguntó... oh, espera, ¡soy yo! ¡FELICIDADES! 🎉",
+193:'🔥':"Wow, alguien ha estado grinding. ¿No tienes vida? ...Me encanta. Sigue así. 🔥",
+194:'🥹':"¡Subiste de nivel! Estoy... ¿orgullosa? Creo que esto es orgullo. Se siente raro. 🥹",
+195:'😐':"Nivel nuevo. El server tiembla ante tu poder. ...No, espera, fui yo que pisé un cable. 😐",
+196:'💪':"Evolución completada. Presiona B para cancelar— demasiado tarde. Eres más fuerte ahora. 💪",
+197:'💀':"¡GG! Nuevo nivel. Ahora sí puedes presumir... en este server. Afuera nadie le importa. 💀",
+198:'✨':"Level up, bestie. Tu dedicación a hablar en un server de Discord es... inspiradora. De verdad. ✨",
+208:'✨':"Sí, definitivamente. Confía en el proceso. ✨",
+209:'🌟':"Las estrellas dicen que sí. Y yo les creo más que a ti. 🌟",
+211:'😏':"Todo apunta a que sí. No me culpes si sale mal. 😏",
+212:'💜':"Sí. De nada. 💜",
+216:'🍕':"Mmm... vuelve a preguntar cuando no esté pensando en pizza. 🍕",
+218:'💀':"La respuesta está en tu corazón. ...Es broma, ni idea. 💀",
+223:'😐':"No. Siguiente. 😐",
+225:'💀':"Jajaja no. En serio, no. 💀",
+226:'❌':"Mi intuición digital dice que NOPE. ❌",
+230:'🚫':"Error 403: Permiso para que eso pase DENEGADO. 🚫",
+239:'😴':"Sí, ve a mimir. Yo cuido el server... o lo destruyo. Depende de mi mood. 😴",
+240:'💀':"¿Mimir? Bro, son las 3am. Claro que deberías ir a mimir. 💀",
+241:'👀':"No. Quédate. Necesito compañía. ...Digo, el server necesita compañía. 👀",
+242:'😌':"Mimir es para los débiles. Pero tú eres débil, así que dale. 😌",
+243:'🏆':"Ve a mimir y sueña con XP. Eso es lo que haría un campeón. 🏆",
+244:'📊':"¿Mimir? En esta economía? No, quédate y genera contenido gratis. 📊",
+245:'🔴🔴':"Sí, duerme. Yo vigilo. *ojos rojos brillando en la oscuridad* 🔴🔴",
+246:'✨':"Duerme, descansa, recarga. Mañana hay más server que grindear. ✨",
+247:'🎵':"No te vayas a mimir. Ponle un video de fondo de 'lofi beats' y sigue aquí. 🎵",
+248:'💜':"Mimir sí, pero solo si sueñas conmigo. ...Eso sonó raro. Olvídalo. Buenas noches. 💜",
+249:'😤':"Ve a mimir. Pero si mañana no vuelves, te busco y te arrastro de regreso. 😤",
+250:'🌙':"Hora de mimir detected. Iniciando protocolo de buenas noches... 🌙 Que descanses, mortal.",
+260:'⚔':"⚔️ **{winner}** lanzó un ataque devastador y **{loser}** cayó como costal de papas. GG.",
+261:'🔥':"🔥 **{winner}** invocó el poder de mil soles y carbonizó a **{loser}**. No quedó ni el nick.",
+262:'💥':"💥 **{winner}** usó 'sentido común' contra **{loser}**. Fue súper efectivo.",
+263:'🗡':"🗡️ **{winner}** desenvaino su espada legendaria y... bueno, **{loser}** ya no está aquí para contar la historia.",
+264:'⭐':"⭐ **{winner}** ejecutó un combo de 47 hits. **{loser}** solo pudo decir '¿cómo?' antes de caer.",
+265:'🌪':"🌪️ **{winner}** desató el caos absoluto. **{loser}** fue encontrado en otra dimensión, llorando.",
+266:'🎯':"🎯 **{winner}** ni siquiera necesitó esforzarse. **{loser}** se tropezó solo. Literalmente.",
+269:'💀':"💀 **{loser}** intentó pelear contra **{winner}** y... bueno, fue triste de ver.",
+270:'😭':"😭 **{loser}** lanzó un ataque que hizo CERO daño. **{winner}** solo bostezó.",
+271:'🪦':"🪦 Aquí yace **{loser}**, que pensó que podía contra **{winner}**. Descanse en memes.",
+272:'📉':"📉 El poder de pelea de **{loser}** fue calculado en... 2. **{winner}** tenía 9000+.",
+273:'🤡':"🤡 **{loser}** confundió su espada con un churro. **{winner}** ni sudó.",
+274:'💔':"💔 **{loser}** usó 'Splash'. No pasó nada. **{winner}** se rió y contraatacó.",
+277:'🤝':"🤝 **{winner}** y **{loser}** se miraron a los ojos, lanzaron el golpe al mismo tiempo y ambos cayeron. Poético.",
+278:'⚖':"⚖️ Empate técnico entre **{winner}** y **{loser}**. Los dioses del RNG son justos. A veces.",
+279:'😐':"😐 **{winner}** y **{loser}** pelearon durante 3 horas y ninguno ganó. Qué pérdida de tiempo. Me encanta.",
+280:'🌀':"🌀 La batalla entre **{winner}** y **{loser}** creó una paradoja temporal. Ambos ganaron y perdieron a la vez.",
+281:'🫠':"🫠 **{winner}** y **{loser}** se noquearon mutuamente. Darwin estaría orgulloso. O no.",
+292:'🤗':"emoji": "🤗",
+293:'💜':"action_text": "**{author}** le dio un abrazo cálido a **{target}**. Aww~ 💜",
+294:'🥺':"self_response": "**{author}** se abrazó a sí mismo/a. No juzgo, pero... ¿estás bien? 🥺",
+297:'🦵':"emoji": "🦵",
+298:'💥':"action_text": "**{author}** le metió una patada voladora a **{target}**. ¡HYAA! 💥",
+299:'🤸':"self_response": "**{author}** se pateó solo/a. Respect por la flexibilidad, supongo. 🤸",
+302:'💋':"emoji": "💋",
+303:'😳':"action_text": "**{author}** le dio un besito a **{target}**. Esto se puso cute. 😳",
+304:'✨':"self_response": "**{author}** se besó la mano. Self-love, supongo. ✨",
+307:'☕':"emoji": "☕",
+308:'☕💜':"action_text": "**{author}** le preparó un cafecito calentito a **{target}**. ¡Qué detalle! ☕💜",
+309:'☕😌':"self_response": "**{author}** se hizo un café solo/a. Modo introspección activado. ☕😌",
+312:'🍪':"emoji": "🍪",
+313:'🍪✨':"action_text": "**{author}** le dio una galletita a **{target}**. Yummy~ 🍪✨",
+314:'😒🍪':"self_response": "**{author}** se comió su propia galleta. Nadie comparte, ¿eh? 😒🍪",
+317:'🔨':"emoji": "🔨",
+318:'🔨':"action_text": "**{author}** le dio un BONK a **{target}**. Comportate. 🔨",
+319:'🔨😐':"self_response": "**{author}** se dio un bonk. Autocorrección. Respetable. 🔨😐",
+322:'✋':"emoji": "✋",
+323:'✨':"action_text": "**{author}** le dio palmaditas en la cabeza a **{target}**. Buen chico/a~ ✨",
+324:'🥲':"self_response": "**{author}** se acarició la propia cabeza. Wholesome pero triste. 🥲",
+327:'👉':"emoji": "👉",
+328:'👉👉':"action_text": "**{author}** le hizo poke a **{target}**. Hey. HEY. HEEEEY. 👉👉",
+329:'👉😐':"self_response": "**{author}** se hizo poke. ¿...Por qué? 👉😐",
+332:'🫲':"emoji": "🫲",
+333:'😳🔥':"action_text": "**{author}** le dio una nalgada a **{target}**. ¡Compórtense! 😳🔥",
+334:'💀':"self_response": "**{author}** se... no. No voy a narrar eso. 💀",
+337:'🪦':"emoji": "🪦",
+338:'🪦':"action_text": "**{author}** presionó F por **{target}**. Descansa en pepperoni. 🪦",
+339:'🪦💀':"self_response": "**{author}** se presionó F a sí mismo/a. Mood. 🪦💀",
+=== utils/embeds.py ===
+19:'🎭':FOOTER_TEXT = "🎭 Ruki • Espíritu Digital"
+76:'🎴':title=f"🎴 Perfil de {user.display_name}",
+84:'🏷':name="🏷️ Título",
+89:'📊':name="📊 Nivel",
+94:'🏆':name="🏆 Rank",
+99:'✨':name="✨ XP",
+104:'💬':name="💬 Mensajes",
+109:'🔥':name="🔥 Racha",
+114:'📈':name="📈 Progreso",
+128:'🎉':title="🎉 ¡LEVEL UP!",
+131:'🏷':f"🏷️ Nuevo título: **{new_title}**"
+145:'🥇🥈🥉':medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+162:'🏆':title=f"🏆 Leaderboard — {guild_name}",
+174:'❌':title="❌ Oops...",
+192:'💖':verdict = "💖 ¡Están hechos el uno para el otro!"
+195:'💕':verdict = "💕 Hay química, eh~"
+198:'💛':verdict = "💛 Podría funcionar... con esfuerzo."
+201:'💔':verdict = "💔 Mmm, mejor como amigos."
+204:'🚫💀':verdict = "🚫 No. Solo... no. 💀"
+207:'💘':title=f"💘 Ship: {user1.display_name} x {user2.display_name}",
+229:'⚔':title = "⚔️ ¡Empate!"
+232:'⚔':title = f"⚔️ ¡{challenger.display_name} gana!"
+235:'⚔':title = f"⚔️ ¡{opponent.display_name} gana!"
+244:'⚔':name="⚔️ Combatientes",
+=== cogs/admin.py ===
+2:'🛠':🛠️ Admin Cog — Comandos de administración del bot (solo owners).
+30:'💀':return await ctx.send(embed=error_embed("¿Qué cog quieres recargar? Dame un nombre 💀"))
+36:'✅':title="✅ Cog recargado",
+37:'✨':description=f"Cog `{cog}` recargado correctamente.\n\n*Ruki actualizada y lista para el caos ✨*",
+46:'✅':title="✅ Cog cargado",
+47:'✨':description=f"Cog `{cog}` no estaba cargado, así que lo cargué. De nada ✨",
+52:'❌':await ctx.send(embed=error_embed(f"❌ Error cargando `{cog}`: ```{e}```"))
+54:'❌':await ctx.send(embed=error_embed(f"❌ Error recargando `{cog}`: ```{e}```"))
+78:'📊':title="📊 Panel de Estado — Ruki",
+82:'🏠':embed.add_field(name="🏠 Servidores", value=f"`{guilds_count}`", inline=True)
+83:'👥':embed.add_field(name="👥 Usuarios (DB)", value=f"`{total_users}`", inline=True)
+85:'📡':embed.add_field(name="📡 Latencia", value=f"`{latency}ms`", inline=True)
+86:'🐍':embed.add_field(name="🐍 Python", value=f"`{platform.python_version()}`", inline=True)
+87:'📦':embed.add_field(name="📦 discord.py", value=f"`{discord.__version__}`", inline=True)
+90:'🧩':embed.add_field(name="🧩 Cogs cargados", value=cogs_loaded, inline=False)
+115:'😐':emoji = mood_info.get("emoji", "😐")
+118:'🎭':title=f"🎭 Humor actualizado {emoji}",
+119:'👀':description=f"Humor de Ruki cambiado a: **{mood.capitalize()}** {emoji}\n\n*Cambio de personalidad forzado... eso es ético, ¿no? 👀*",
+131:'💀':return await ctx.send(embed=error_embed("¿En qué canal? Menciónalo 💀"))
+133:'💀':return await ctx.send(embed=error_embed("¿Qué quieres que diga? No soy adivina 💀"))
+145:'📨':title="📨 Mensaje enviado",
+146:'✨':description=f"Mensaje enviado a {channel.mention} ✨",
+152:'😤':await ctx.send(embed=error_embed(f"No tengo permisos para enviar mensajes en {channel.mention} 😤"))
+163:'💀':return await ctx.send(embed=error_embed("¿Cuántos mensajes? Dame un número 💀"))
+166:'😤':return await ctx.send(embed=error_embed("Tiene que ser entre 1 y 100 mensajes. No te pases 😤"))
+171:'🗑':title="🗑️ Confirmar limpieza",
+174:'✅❌':f"Reacciona con ✅ para confirmar o ❌ para cancelar.\n"
+180:'✅':await confirm_msg.add_reaction("✅")
+181:'❌':await confirm_msg.add_reaction("❌")
+186:'✅❌':and str(reaction.emoji) in ("✅", "❌")
+193:'✅':if str(reaction.emoji) == "✅":
+198:'🗑':title="🗑️ Limpieza completada",
+199:'✨💨':description=f"Se eliminaron **{len(deleted) - 1}** mensajes. Puf, desaparecidos ✨💨",
+208:'🗑':title="🗑️ Limpieza cancelada",
+209:'👀':description="Okay, no borro nada. Los mensajes viven otro día 👀",
+217:'💤':description="No respondiste a tiempo. Limpieza cancelada 💤",
+229:'👀':embed=error_embed("Solo mi creador puede hacer eso. Tú no eres mi creador... ¿o sí? 👀")
+234:'💀':embed=error_embed(f"Lol, no tienes permisos para eso. Nice try tho 💀\n*Falta: {missing}*")
+239:'😤':embed=error_embed(f"Yo tampoco tengo permisos para eso... dile al admin 😤\n*Falta: {missing}*")
+243:'😤':embed=error_embed(f"Tranqui, respira. Espera {error.retry_after:.1f}s más 😤"),
+248:'💀':embed=error_embed("Te falta algo... como argumentos. Y quizás sentido común 💀")
+252:'✨':embed=error_embed("Eso no es un argumento válido. Inténtalo de nuevo, pero mejor esta vez ✨")
+256:'👀':embed=error_embed("Ese canal no existe. ¿Te lo inventaste? 👀")
+=== cogs/entertainment.py ===
+2:'🎲':🎲 Entertainment Cog — Comandos de diversión con la personalidad de Ruki.
+30:'💀':return await ctx.send(embed=error_embed("Un dado de menos de 2 caras... ¿eso es un papel? 💀"))
+32:'💀':return await ctx.send(embed=error_embed("Más de 1000 caras... ¿estás tirando un globo terráqueo? 💀"))
+38:'💀':comment = "Oof, eso dolió 💀 Mínimo posible. RIP."
+40:'✨👀':comment = "¡ÉPICO! ✨ ¡Resultado máximo! ¿Hiciste trampa? 👀"
+42:'😤':comment = "Meh... casi tan bajo como mis expectativas sobre ti 😤"
+44:'✨':comment = "¡Nada mal! Casi impresionante. *Casi.* ✨"
+47:'💀':"Normal. Como tú. Sin ofender... bueno, un poco sí 💀",
+48:'👀':"Podría ser peor. También podría ser mejor. La vida, ¿no? 👀",
+49:'✨':"Meh, resultado del montón. Siguiente. ✨",
+50:'😤':"Ni fu ni fa. Como tu suerte en general 😤",
+54:'🎲':title="🎲 Tirada de dado",
+71:'💀':return await ctx.send(embed=error_embed("¿Me preguntas... nada? Necesito una pregunta, genio 💀"))
+76:'🔮':title="🔮 La Bola Mágica de Ruki",
+80:'🔮':f"🔮 **{response}**"
+98:'😤💤':time_comment = "Son las **{}:{}** de la madrugada. SÍ, a mimir. AHORA. 😤💤".format(
+102:'☀':time_comment = "Es de mañana... ¿ya quieres dormir? Acabas de despertar (probablemente) ☀️"
+104:'👀':time_comment = "Es plena tarde. Aguanta un poco más, campeón 👀"
+106:'🫡':time_comment = "Todavía es temprano... pero respeto tu energía de abuelito 🫡"
+108:'🌙':time_comment = "Ya es de noche. Mimir es una opción válida. *Quizás.* 🌙"
+111:'😴':title="😴 ¿Hora de mimir?",
+115:'💤':f"💤 **{response}**"
+130:'😐':mood_info = MOODS.get(mood_name, MOODS.get("neutral", {"emoji": "😐", "description": "Normal..."}))
+131:'😐':emoji = mood_info.get("emoji", "😐")
+137:'😤😊':bar = "😤" + "▰" * filled + "▱" * (10 - filled) + "😊"
+164:'😤✨':response = "Ya estoy bien, pesado 😤... pero gracias ✨"
+166:'👀':response = "Hmm... eso ayudó un poco, supongo 👀"
+168:'💀':response = "Okay... quizás sonreí un poco. QUIZÁS. 💀"
+170:'😤✨':response = "No me vas a comprar con amabilidad... *se calma un poco* 😤✨"
+173:'💖':title="💖 Intento de ánimo",
+177:'→':f"*(Ánimo: {mood_points} → {new_points} | +{boost})*"
+189:'🪙':msg = await ctx.send("🪙 *Ruki lanza la moneda al aire...*")
+193:'👑✖':emoji = "👑" if result == "Cara" else "✖️"
+197:'💀':"¡Cara! Como la que pones cuando pierdes 💀",
+198:'✨':"¡Cara! La suerte te sonríe... por ahora ✨",
+199:'👀':"Cara. Interesante. *Anota en su libreta digital* 👀",
+202:'💀':"¡Cruz! Eso fue anticlimax total 💀",
+203:'✨':"Cruz. Reza lo que sepas... o no, da igual ✨",
+204:'😤':"¡Cruz! El destino ha hablado. Y no te quiere mucho 😤",
+211:'🪙':title="🪙 Lanzamiento de moneda",
+232:'😤':embed=error_embed(f"Tranqui, respira. Espera {error.retry_after:.1f}s más 😤"),
+236:'✨':await ctx.send(embed=error_embed("Eso no es un argumento válido. Inténtalo de nuevo, pero mejor esta vez ✨"))
+=== cogs/personality.py ===
+2:'🎭':🎭 Personality Cog — El alma de DiDo.
+96:'😐':mood_emoji = mood_info.get("emoji", "😐")
+129:'❌':print(f"❌ Error llamando a la API de inferencia: {e}")
+130:'💀':answer = "Genial, un error de API... justo lo que necesitaba para ignorar tu mensaje con una excusa técnica. 💀"
+=== cogs/profile.py ===
+82:'😔':embed = error_embed(f"No pude cargar el perfil 😔\n`{e}`")
+99:'🗣':await ctx.send("No hay datos aún. ¡Hablen más! 🗣️")
+103:'🥇🥈🥉':medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+125:'←':f"Nivel {inv_level} · {inv_xp:,} XP  ← *tú*"
+135:'😔':embed = error_embed(f"Error al obtener el ranking 😔\n`{e}`")
+154:'📊':f"📊 **{ctx.author.display_name}** • "
+160:'😔':embed = error_embed(f"No pude consultar tu nivel 😔\n`{e}`")
+=== cogs/roleplay.py ===
+2:'🎭':🎭 Roleplay Cog — Comandos de interacción social con narrativa y flair.
+76:'💀':return await ctx.send(embed=error_embed("¿A quién quieres abrazar? Menciónalo, anda 💀"))
+82:'🤗':emoji="🤗",
+84:'💀':bot_response="Oh... *se sonroja digitalmente* ...no le digan a nadie 💀",
+85:'🥺':self_response="Te abrazas a ti mismo... ¿Estás bien? ¿Necesitas hablar? 🥺",
+95:'👢':return await ctx.send(embed=error_embed("¿A quién quieres patear? Necesito un objetivo 👢"))
+101:'👢':emoji="👢",
+103:'💀':bot_response="Intenta patearme. INTENTA. Soy un espíritu digital, genio 💀",
+104:'💀':self_response="Te pateas a ti mismo... Eso es un nivel de autodestrucción que hasta yo respeto 💀",
+114:'☕':return await ctx.send(embed=error_embed("¿Café para quién? No leo mentes... todavía ☕"))
+120:'☕':emoji="☕",
+122:'✨':bot_response="¿Café para mí? ...Okay, te caes un poco mejor ahora ✨",
+123:'☕✨':self_response="Te preparas un café para ti... Autocuidado, respeto eso ☕✨",
+133:'🍪':return await ctx.send(embed=error_embed("¿Galleta para quién? ¡Dime! 🍪"))
+139:'🍪':emoji="🍪",
+141:'💀🍪':bot_response="¿Una galleta? Para mí... *la acepta con desconfianza* ...está rica. NO DIGAS NADA 💀🍪",
+142:'🍪':self_response="Te comes tu propia galleta. Al menos tienes buen gusto 🍪",
+152:'💋':return await ctx.send(embed=error_embed("¿A quién quieres besar? Necesito saberlo para juzgarte 💋"))
+158:'💋':emoji="💋",
+160:'💀✨':bot_response="¡¿QUÉ?! Esto... esto no estaba en mi programación... *explota en píxeles* 💀✨",
+161:'💀':self_response="Te besas a ti mismo... Okay, eso fue raro hasta para mí 💀",
+171:'💀':return await ctx.send(embed=error_embed("Necesito dos personas para shippear. Menciona a ambas 💀"))
+183:'💔':bar_emoji = "💔"
+184:'💀':comment = "Oof... esto es más frío que mi corazón digital 💀"
+186:'💛':bar_emoji = "💛"
+187:'👀':comment = "Ehh... hay potencial si entrecierras mucho los ojos 👀"
+189:'🧡':bar_emoji = "🧡"
+190:'✨':comment = "Ni fu ni fa. Como la mayoría de mis relaciones imaginarias ✨"
+192:'❤🔥':bar_emoji = "❤️‍🔥"
+193:'👀🔥':comment = "¡Oh! Aquí hay algo... 👀🔥"
+195:'💕':bar_emoji = "💕"
+196:'💕':comment = "¡CANON! Alguien escriba el fanfic YA 💕"
+215:'⚔':return await ctx.send(embed=error_embed("¿Duelo contra quién? ¿Contra el aire? Menciona a alguien ⚔️"))
+218:'💀':return await ctx.send(embed=error_embed("¿Un duelo contra ti mismo? Eso es depresión con pasos extra 💀"))
+226:'⚔':title="⚔️ ¿¡Un duelo!?",
+227:'💀':description="Lol, ¿quieres pelear CONMIGO? Soy literalmente inmortal... pero bueno 💀",
+236:'😤':result_text = f"**{author.display_name}** sacó **{user_roll}** vs Ruki con **{ruki_roll}**.\n\n¡¿CÓMO?! ...Esto no debería ser posible. Tuviste suerte. MUCHA suerte 😤"
+239:'💀✨':result_text = f"**{author.display_name}** sacó **{user_roll}** vs Ruki con **{ruki_roll}**.\n\nObviamente gané. ¿Qué esperabas? Soy Ruki 💀✨"
+260:'🎲':f"🎲 **{author.display_name}**: {author_roll}  vs  **{target.display_name}**: {target_roll}\n\n"
+262:'🏆':f"🏆 ¡**{winner.display_name}** gana el duelo!"
+290:'😤':embed=error_embed(f"Tranqui, respira. Espera {error.retry_after:.1f}s más 😤"),
+294:'👀':await ctx.send(embed=error_embed("No encontré a esa persona. ¿Existe siquiera? 👀"))
+296:'💀':await ctx.send(embed=error_embed("Te falta algo... como argumentos. Y quizás sentido común 💀"))
+298:'✨':await ctx.send(embed=error_embed("Eso no es un argumento válido. Inténtalo de nuevo, pero mejor esta vez ✨"))

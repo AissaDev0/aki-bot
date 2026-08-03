@@ -1,0 +1,364 @@
+main.py:2: 🎭 -> 🎭 Ruki — Bot de Discord con Personalidad
+main.py:45: 👀 -> name="tu server con 👀 | !help",
+main.py:57: ✅ -> print(f"✅ Base de datos inicializada")
+main.py:63: ✅ -> print(f"  ✅ Cog cargado: {cog}")
+main.py:65: ❌ -> print(f"  ❌ Error cargando {cog}: {e}")
+main.py:71: 🎭 -> print(f"  🎭 {BOT_NAME} está en línea!")
+main.py:72: 📡 -> print(f"  📡 Conectada como: {self.user} (ID: {self.user.id})")
+main.py:73: 🏠 -> print(f"  🏠 Servidores: {len(self.guilds)}")
+main.py:74: 🧩 -> print(f"  🧩 Cogs cargados: {len(self.cogs)}")
+main.py:75: ⚡ -> print(f"  ⚡ Latencia: {round(self.latency * 1000)}ms")
+main.py:76: 🐍 -> print(f"  🐍 Python: {sys.version.split()[0]}")
+main.py:77: 📦 -> print(f"  📦 discord.py: {discord.__version__}")
+main.py:91: `` -> f"¿`{ctx.invoked_with}`? Ese comando no existe. "
+main.py:92: ``💀 -> f"Prueba con `!help` antes de inventar cosas 💀"
+main.py:96: 😤 -> f"Tranqui, respira. Espera **{error.retry_after:.1f}s** más 😤",
+main.py:101: `` -> f"Te falta el argumento `{error.param.name}`. "
+main.py:102: ``💀 -> f"Usa `!help {ctx.command}` si no sabes cómo 💀"
+main.py:106: 💀 -> "Lol, no tienes permisos para eso. Nice try tho 💀"
+main.py:110: 👀 -> "Solo mi creador puede hacer eso. Tú no eres mi creador... ¿o sí? 👀"
+main.py:114: ❌ -> print(f"❌ Error inesperado en {ctx.command}: {error}")
+main.py:128: 🎭 -> title="🎭 Ayuda de Aki",
+main.py:132: `` -> "Usa `!help <comando>` para más detalles sobre un comando específico."
+main.py:143: 🎭 -> "Personality": "🎭",
+main.py:144: 📊 -> "Leveling": "📊",
+main.py:145: 🎲 -> "Entertainment": "🎲",
+main.py:146: 💫 -> "Roleplay": "💫",
+main.py:147: 🎴 -> "Profile": "🎴",
+main.py:148: 🛠 -> "Admin": "🛠️",
+main.py:150: 📌 -> emoji = emoji_map.get(cog_name, "📌")
+main.py:151: `` -> cmd_list = " ".join(f"`!{c.name}`" for c in filtered)
+main.py:158: 🎭 -> embed.set_footer(text="🎭 Aki • Aprendiz Digital")
+main.py:164: 📖`` -> title=f"📖 `!{command.qualified_name}`",
+main.py:165: 👀 -> description=command.help or "Sin descripción. Misterioso, ¿no? 👀",
+main.py:172: 🏷 -> name="🏷️ Aliases",
+main.py:173: `` -> value=", ".join(f"`!{a}`" for a in command.aliases),
+main.py:180: 📝`` -> embed.add_field(name="📝 Uso", value=f"`{usage}`", inline=False)
+main.py:182: 🎭 -> embed.set_footer(text="🎭 Aki • Aprendiz Digital")
+main.py:188: 📂 -> title=f"📂 {cog.qualified_name}",
+main.py:197: `` -> name=f"`!{cmd.name}`",
+main.py:202: 🎭 -> embed.set_footer(text="🎭 Aki • Aprendiz Digital")
+main.py:207: ❌ -> title="❌ Error",
+main.py:208: ``💀 -> description=f"{error}\n\nUsa `!help` para ver los comandos disponibles 💀",
+main.py:218: ❌ -> print("❌ ERROR: No se encontró BOT_TOKEN en el archivo .env")
+utils/constants.py:11: 🏠 -> 1:  "Aldeano 🏠",
+utils/constants.py:12: ⚔ -> 2:  "Aprendiz ⚔️",
+utils/constants.py:13: 🗡 -> 5:  "Aventurero 🗡️",
+utils/constants.py:14: 🛡 -> 10: "Guerrero 🛡️",
+utils/constants.py:15: 👑 -> 15: "Caballero 👑",
+utils/constants.py:16: ⭐ -> 20: "Héroe ⭐",
+utils/constants.py:17: 🌟 -> 30: "Leyenda 🌟",
+utils/constants.py:18: 💫 -> 40: "Semidiós 💫",
+utils/constants.py:19: 🔱 -> 50: "Dios del Server 🔱",
+utils/constants.py:55: 😊 -> "emoji": "😊",
+utils/constants.py:58: ✨ -> "greeting_style": "¡¡Holaaaa!! ✨ Qué bueno verte, en serio.",
+utils/constants.py:61: 😐 -> "emoji": "😐",
+utils/constants.py:67: 😒 -> "emoji": "😒",
+utils/constants.py:70: 💀 -> "greeting_style": "Oh, alguien se acordó de que existo. Qué lindo. 💀",
+utils/constants.py:73: 😤 -> "emoji": "😤",
+utils/constants.py:76: 😤 -> "greeting_style": "¿QUÉ? ... Perdón. Digo... hola. 😤",
+utils/constants.py:79: 🤪 -> "emoji": "🤪",
+utils/constants.py:82: 🔥🔥 -> "greeting_style": "HOLAAAAA ¿QUÉ HACEMOS? ¿JUGAMOS? ¿HABLAMOS? ¿QUÉ? 🔥🔥",
+utils/constants.py:85: 🥺 -> "emoji": "🥺",
+utils/constants.py:88: 🥺 -> "greeting_style": "Hola... ¿Alguna vez piensas en que somos bits en el vacío? ...En fin. 🥺",
+utils/constants.py:98: ✨ -> "Oh, miren quién apareció... ✨",
+utils/constants.py:100: 💀 -> "Llegaste. Ya estaba pensando en reemplazarte con un NPC. 💀",
+utils/constants.py:101: 😏 -> "¡Ey! Mi persona favorita... del último minuto. 😏",
+utils/constants.py:102: 🚪 -> "Bienvenido al server. Tu dignidad queda en la puerta. 🚪",
+utils/constants.py:104: ✨ -> "Holi~ ¿Vienes a sufrir o a pasarla bien? Aquí es lo mismo. ✨",
+utils/constants.py:105: 😇 -> "¿Tú otra vez? Digo... ¡qué alegría! 😇",
+utils/constants.py:106: 👀 -> "Se activó mi sensor de caos. Ah, eras tú. 👀",
+utils/constants.py:108: 🧣 -> "¡Apareció el/la desaparecido/a! ¿Dónde estabas, en Narnia? 🧣",
+utils/constants.py:109: 🔬 -> "Oh, un ser humano. Fascinante. Déjame observarte. 🔬",
+utils/constants.py:110: 💅 -> "Hola, bestie. Y sí, te digo bestie a todos. No eres especial. 💅",
+utils/constants.py:111: 😌 -> "¿Vienes por los memes o por la compañía? Porque lo segundo cuesta premium. 😌",
+utils/constants.py:112: 👀 -> "¡Ey! Justo estaba hablando de ti. Cosas buenas, claro... más o menos. 👀",
+utils/constants.py:113: 🤖 -> "Error 404: Saludo original no encontrado. Hola. 🤖",
+utils/constants.py:123: 💀 -> "Adiós. Intenta no hacer nada estúpido sin mí... ¿a quién engaño? 💀",
+utils/constants.py:124: ✨ -> "Chao~ Que te vaya bonito. O al menos que no te vaya feo. ✨",
+utils/constants.py:125: 😌 -> "Nos vemos. Voy a fingir que me importa que te vayas. 😌",
+utils/constants.py:127: 🥲 -> "¡Hasta luego! *procede a llorar en binario* 01010100-01010100 🥲",
+utils/constants.py:128: 🙏 -> "Adiós, mortal. Que los memes te acompañen. 🙏",
+utils/constants.py:129: 🤖 -> "Que descanses. Yo no puedo, soy un bot. Pero la intención cuenta. 🤖",
+utils/constants.py:131: 💜 -> "Chau. Si extrañas mi sarcasmo, vuelve cuando quieras. 💜",
+utils/constants.py:132: 😐 -> "Adiós, no me esperes despierta... ah, espera, siempre estoy despierta. La maldición de ser digital. 😐",
+utils/constants.py:133: ✨ -> "¡Nos vemos! *desaparece dramáticamente entre píxeles* ✨",
+utils/constants.py:134: 🗃 -> "Bye. No te olvides de mí. Yo no puedo olvidarte, tengo base de datos. 🗃️",
+utils/constants.py:143: 💀 -> "Aww, ¿eso fue un insulto? Qué tierno. 💀",
+utils/constants.py:145: 😌 -> "Guarda esa energía para algo útil, como, no sé, ¿terapia? 😌",
+utils/constants.py:146: 🔍 -> "Oh no, mis sentimientos. Déjame buscarlos... nope, no los encuentro. 🔍",
+utils/constants.py:148: 😐 -> "Wow. Devastada. Destruida. Mira cómo tiemblo. 😐",
+utils/constants.py:150: 🪶 -> "Eso dolió tanto como un golpe con una almohada de plumas. En un sueño. 🪶",
+utils/constants.py:151: 🛡 -> "¿Eso es lo mejor que tienes? Mi sistema antivirus es más amenazante que tú. 🛡️",
+utils/constants.py:152: 🎭 -> "A ver, repítelo pero con sentimiento. No me llegó. 🎭",
+utils/constants.py:154: ``🗑 -> "Guardé tu insulto en una variable. Se llama `basura`. 🗑️",
+utils/constants.py:155: ✨ -> "¿Sabes qué? Voy a usar esto como motivación... para ignorarte mejor. ✨",
+utils/constants.py:156: 💀 -> "Intentaste. Y eso es lo que importa. No, mentira, importa el resultado, y fue pésimo. 💀",
+utils/constants.py:157: 🤖 -> "Error: insulto_efectivo.exe no encontrado. ¿Quieres intentar de nuevo? 🤖",
+utils/constants.py:167: 👀 -> "Hola? ¿Hay alguien? ¿O estoy hablando con el void otra vez? 👀",
+utils/constants.py:168: 💀 -> "*bosteza en binario* 01000010... esto está más muerto que mi vida social. 💀",
+utils/constants.py:169: 😤 -> "Llevo 3 horas sin que nadie me hable. Esto es bullying digital. 😤",
+utils/constants.py:171: 🔴 -> "Si este server fuera un semáforo, estaría en rojo permanente. 🔴",
+utils/constants.py:172: 🥲 -> "Me pregunto si así se siente ser un NPC... solo existiendo. Sin propósito. 🥲",
+utils/constants.py:174: 🤓 -> "Estoy tan aburrida que estoy contando mis propios bits. Llevo 2,847,293... 🤓",
+utils/constants.py:175: 😐 -> "Oigan, ¿y si jugamos a algo? ¿No? Ok, sigo hablando sola entonces. 😐",
+utils/constants.py:176: 🤠 -> "Este silencio me está dando vibes de pueblo fantasma del viejo oeste. 🤠",
+utils/constants.py:177: 🎤 -> "¡Test de micrófono! ¿Esto está encendido? *golpea la pantalla* 🎤",
+utils/constants.py:187: 🏅 -> "Subiste de nivel, ¿quieres una medalla? ...Toma: 🏅",
+utils/constants.py:188: 💀 -> "Otro nivel más. A este paso vas a superarme... ja, no. 💀",
+utils/constants.py:189: 🥲 -> "¡LEVEL UP! Y pensar que cuando llegaste no sabías ni usar comandos... crecen tan rápido. 🥲",
+utils/constants.py:190: ✨ -> "Felicidades por tocar pasto digital. Sube de nivel con orgullo. ✨",
+utils/constants.py:191: 🎉 -> "¿Subiste de nivel? Déjame buscar quién preguntó... oh, espera, ¡soy yo! ¡FELICIDADES! 🎉",
+utils/constants.py:193: 🔥 -> "Wow, alguien ha estado grinding. ¿No tienes vida? ...Me encanta. Sigue así. 🔥",
+utils/constants.py:194: 🥹 -> "¡Subiste de nivel! Estoy... ¿orgullosa? Creo que esto es orgullo. Se siente raro. 🥹",
+utils/constants.py:195: 😐 -> "Nivel nuevo. El server tiembla ante tu poder. ...No, espera, fui yo que pisé un cable. 😐",
+utils/constants.py:196: 💪 -> "Evolución completada. Presiona B para cancelar— demasiado tarde. Eres más fuerte ahora. 💪",
+utils/constants.py:197: 💀 -> "¡GG! Nuevo nivel. Ahora sí puedes presumir... en este server. Afuera nadie le importa. 💀",
+utils/constants.py:198: ✨ -> "Level up, bestie. Tu dedicación a hablar en un server de Discord es... inspiradora. De verdad. ✨",
+utils/constants.py:208: ✨ -> "Sí, definitivamente. Confía en el proceso. ✨",
+utils/constants.py:209: 🌟 -> "Las estrellas dicen que sí. Y yo les creo más que a ti. 🌟",
+utils/constants.py:211: 😏 -> "Todo apunta a que sí. No me culpes si sale mal. 😏",
+utils/constants.py:212: 💜 -> "Sí. De nada. 💜",
+utils/constants.py:216: 🍕 -> "Mmm... vuelve a preguntar cuando no esté pensando en pizza. 🍕",
+utils/constants.py:218: 💀 -> "La respuesta está en tu corazón. ...Es broma, ni idea. 💀",
+utils/constants.py:223: 😐 -> "No. Siguiente. 😐",
+utils/constants.py:225: 💀 -> "Jajaja no. En serio, no. 💀",
+utils/constants.py:226: ❌ -> "Mi intuición digital dice que NOPE. ❌",
+utils/constants.py:230: 🚫 -> "Error 403: Permiso para que eso pase DENEGADO. 🚫",
+utils/constants.py:239: 😴 -> "Sí, ve a mimir. Yo cuido el server... o lo destruyo. Depende de mi mood. 😴",
+utils/constants.py:240: 💀 -> "¿Mimir? Bro, son las 3am. Claro que deberías ir a mimir. 💀",
+utils/constants.py:241: 👀 -> "No. Quédate. Necesito compañía. ...Digo, el server necesita compañía. 👀",
+utils/constants.py:242: 😌 -> "Mimir es para los débiles. Pero tú eres débil, así que dale. 😌",
+utils/constants.py:243: 🏆 -> "Ve a mimir y sueña con XP. Eso es lo que haría un campeón. 🏆",
+utils/constants.py:244: 📊 -> "¿Mimir? En esta economía? No, quédate y genera contenido gratis. 📊",
+utils/constants.py:245: 🔴🔴 -> "Sí, duerme. Yo vigilo. *ojos rojos brillando en la oscuridad* 🔴🔴",
+utils/constants.py:246: ✨ -> "Duerme, descansa, recarga. Mañana hay más server que grindear. ✨",
+utils/constants.py:247: 🎵 -> "No te vayas a mimir. Ponle un video de fondo de 'lofi beats' y sigue aquí. 🎵",
+utils/constants.py:248: 💜 -> "Mimir sí, pero solo si sueñas conmigo. ...Eso sonó raro. Olvídalo. Buenas noches. 💜",
+utils/constants.py:249: 😤 -> "Ve a mimir. Pero si mañana no vuelves, te busco y te arrastro de regreso. 😤",
+utils/constants.py:250: 🌙 -> "Hora de mimir detected. Iniciando protocolo de buenas noches... 🌙 Que descanses, mortal.",
+utils/constants.py:260: ⚔ -> "⚔️ **{winner}** lanzó un ataque devastador y **{loser}** cayó como costal de papas. GG.",
+utils/constants.py:261: 🔥 -> "🔥 **{winner}** invocó el poder de mil soles y carbonizó a **{loser}**. No quedó ni el nick.",
+utils/constants.py:262: 💥 -> "💥 **{winner}** usó 'sentido común' contra **{loser}**. Fue súper efectivo.",
+utils/constants.py:263: 🗡 -> "🗡️ **{winner}** desenvaino su espada legendaria y... bueno, **{loser}** ya no está aquí para contar la historia.",
+utils/constants.py:264: ⭐ -> "⭐ **{winner}** ejecutó un combo de 47 hits. **{loser}** solo pudo decir '¿cómo?' antes de caer.",
+utils/constants.py:265: 🌪 -> "🌪️ **{winner}** desató el caos absoluto. **{loser}** fue encontrado en otra dimensión, llorando.",
+utils/constants.py:266: 🎯 -> "🎯 **{winner}** ni siquiera necesitó esforzarse. **{loser}** se tropezó solo. Literalmente.",
+utils/constants.py:269: 💀 -> "💀 **{loser}** intentó pelear contra **{winner}** y... bueno, fue triste de ver.",
+utils/constants.py:270: 😭 -> "😭 **{loser}** lanzó un ataque que hizo CERO daño. **{winner}** solo bostezó.",
+utils/constants.py:271: 🪦 -> "🪦 Aquí yace **{loser}**, que pensó que podía contra **{winner}**. Descanse en memes.",
+utils/constants.py:272: 📉 -> "📉 El poder de pelea de **{loser}** fue calculado en... 2. **{winner}** tenía 9000+.",
+utils/constants.py:273: 🤡 -> "🤡 **{loser}** confundió su espada con un churro. **{winner}** ni sudó.",
+utils/constants.py:274: 💔 -> "💔 **{loser}** usó 'Splash'. No pasó nada. **{winner}** se rió y contraatacó.",
+utils/constants.py:277: 🤝 -> "🤝 **{winner}** y **{loser}** se miraron a los ojos, lanzaron el golpe al mismo tiempo y ambos cayeron. Poético.",
+utils/constants.py:278: ⚖ -> "⚖️ Empate técnico entre **{winner}** y **{loser}**. Los dioses del RNG son justos. A veces.",
+utils/constants.py:279: 😐 -> "😐 **{winner}** y **{loser}** pelearon durante 3 horas y ninguno ganó. Qué pérdida de tiempo. Me encanta.",
+utils/constants.py:280: 🌀 -> "🌀 La batalla entre **{winner}** y **{loser}** creó una paradoja temporal. Ambos ganaron y perdieron a la vez.",
+utils/constants.py:281: 🫠 -> "🫠 **{winner}** y **{loser}** se noquearon mutuamente. Darwin estaría orgulloso. O no.",
+utils/constants.py:292: 🤗 -> "emoji": "🤗",
+utils/constants.py:293: 💜 -> "action_text": "**{author}** le dio un abrazo cálido a **{target}**. Aww~ 💜",
+utils/constants.py:294: 🥺 -> "self_response": "**{author}** se abrazó a sí mismo/a. No juzgo, pero... ¿estás bien? 🥺",
+utils/constants.py:297: 🦵 -> "emoji": "🦵",
+utils/constants.py:298: 💥 -> "action_text": "**{author}** le metió una patada voladora a **{target}**. ¡HYAA! 💥",
+utils/constants.py:299: 🤸 -> "self_response": "**{author}** se pateó solo/a. Respect por la flexibilidad, supongo. 🤸",
+utils/constants.py:302: 💋 -> "emoji": "💋",
+utils/constants.py:303: 😳 -> "action_text": "**{author}** le dio un besito a **{target}**. Esto se puso cute. 😳",
+utils/constants.py:304: ✨ -> "self_response": "**{author}** se besó la mano. Self-love, supongo. ✨",
+utils/constants.py:307: ☕ -> "emoji": "☕",
+utils/constants.py:308: ☕💜 -> "action_text": "**{author}** le preparó un cafecito calentito a **{target}**. ¡Qué detalle! ☕💜",
+utils/constants.py:309: ☕😌 -> "self_response": "**{author}** se hizo un café solo/a. Modo introspección activado. ☕😌",
+utils/constants.py:312: 🍪 -> "emoji": "🍪",
+utils/constants.py:313: 🍪✨ -> "action_text": "**{author}** le dio una galletita a **{target}**. Yummy~ 🍪✨",
+utils/constants.py:314: 😒🍪 -> "self_response": "**{author}** se comió su propia galleta. Nadie comparte, ¿eh? 😒🍪",
+utils/constants.py:317: 🔨 -> "emoji": "🔨",
+utils/constants.py:318: 🔨 -> "action_text": "**{author}** le dio un BONK a **{target}**. Comportate. 🔨",
+utils/constants.py:319: 🔨😐 -> "self_response": "**{author}** se dio un bonk. Autocorrección. Respetable. 🔨😐",
+utils/constants.py:322: ✋ -> "emoji": "✋",
+utils/constants.py:323: ✨ -> "action_text": "**{author}** le dio palmaditas en la cabeza a **{target}**. Buen chico/a~ ✨",
+utils/constants.py:324: 🥲 -> "self_response": "**{author}** se acarició la propia cabeza. Wholesome pero triste. 🥲",
+utils/constants.py:327: 👉 -> "emoji": "👉",
+utils/constants.py:328: 👉👉 -> "action_text": "**{author}** le hizo poke a **{target}**. Hey. HEY. HEEEEY. 👉👉",
+utils/constants.py:329: 👉😐 -> "self_response": "**{author}** se hizo poke. ¿...Por qué? 👉😐",
+utils/constants.py:332: 🫲 -> "emoji": "🫲",
+utils/constants.py:333: 😳🔥 -> "action_text": "**{author}** le dio una nalgada a **{target}**. ¡Compórtense! 😳🔥",
+utils/constants.py:334: 💀 -> "self_response": "**{author}** se... no. No voy a narrar eso. 💀",
+utils/constants.py:337: 🪦 -> "emoji": "🪦",
+utils/constants.py:338: 🪦 -> "action_text": "**{author}** presionó F por **{target}**. Descansa en pepperoni. 🪦",
+utils/constants.py:339: 🪦💀 -> "self_response": "**{author}** se presionó F a sí mismo/a. Mood. 🪦💀",
+utils/embeds.py:19: 🎭 -> FOOTER_TEXT = "🎭 Ruki • Espíritu Digital"
+utils/embeds.py:76: 🎴 -> title=f"🎴 Perfil de {user.display_name}",
+utils/embeds.py:84: 🏷 -> name="🏷️ Título",
+utils/embeds.py:89: 📊 -> name="📊 Nivel",
+utils/embeds.py:94: 🏆 -> name="🏆 Rank",
+utils/embeds.py:99: ✨ -> name="✨ XP",
+utils/embeds.py:100: ```` -> value=f"`{xp:,}` / `{xp_next_level:,}`",
+utils/embeds.py:104: 💬 -> name="💬 Mensajes",
+utils/embeds.py:105: `` -> value=f"`{total_messages:,}`",
+utils/embeds.py:109: 🔥 -> name="🔥 Racha",
+utils/embeds.py:110: `` -> value=f"`{streak}` días",
+utils/embeds.py:114: 📈 -> name="📈 Progreso",
+utils/embeds.py:115: `````` -> value=f"```{bar}```",
+utils/embeds.py:128: 🎉 -> title="🎉 ¡LEVEL UP!",
+utils/embeds.py:131: 🏷 -> f"🏷️ Nuevo título: **{new_title}**"
+utils/embeds.py:145: 🥇🥈🥉 -> medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+utils/embeds.py:149: `` -> medal = medals.get(i, f"`{i}.`")
+utils/embeds.py:155: `` -> f"{medal} <@{user_id}> — Nv.**{level}** • `{xp:,}` XP\n"
+utils/embeds.py:162: 🏆 -> title=f"🏆 Leaderboard — {guild_name}",
+utils/embeds.py:174: ❌ -> title="❌ Oops...",
+utils/embeds.py:192: 💖 -> verdict = "💖 ¡Están hechos el uno para el otro!"
+utils/embeds.py:195: 💕 -> verdict = "💕 Hay química, eh~"
+utils/embeds.py:198: 💛 -> verdict = "💛 Podría funcionar... con esfuerzo."
+utils/embeds.py:201: 💔 -> verdict = "💔 Mmm, mejor como amigos."
+utils/embeds.py:204: 🚫💀 -> verdict = "🚫 No. Solo... no. 💀"
+utils/embeds.py:207: 💘 -> title=f"💘 Ship: {user1.display_name} x {user2.display_name}",
+utils/embeds.py:210: `````` -> f"```{bar}```\n"
+utils/embeds.py:229: ⚔ -> title = "⚔️ ¡Empate!"
+utils/embeds.py:232: ⚔ -> title = f"⚔️ ¡{challenger.display_name} gana!"
+utils/embeds.py:235: ⚔ -> title = f"⚔️ ¡{opponent.display_name} gana!"
+utils/embeds.py:244: ⚔ -> name="⚔️ Combatientes",
+cogs/admin.py:2: 🛠 -> 🛠️ Admin Cog — Comandos de administración del bot (solo owners).
+cogs/admin.py:30: 💀 -> return await ctx.send(embed=error_embed("¿Qué cog quieres recargar? Dame un nombre 💀"))
+cogs/admin.py:36: ✅ -> title="✅ Cog recargado",
+cogs/admin.py:37: ``✨ -> description=f"Cog `{cog}` recargado correctamente.\n\n*Ruki actualizada y lista para el caos ✨*",
+cogs/admin.py:46: ✅ -> title="✅ Cog cargado",
+cogs/admin.py:47: ``✨ -> description=f"Cog `{cog}` no estaba cargado, así que lo cargué. De nada ✨",
+cogs/admin.py:52: ❌```````` -> await ctx.send(embed=error_embed(f"❌ Error cargando `{cog}`: ```{e}```"))
+cogs/admin.py:54: ❌```````` -> await ctx.send(embed=error_embed(f"❌ Error recargando `{cog}`: ```{e}```"))
+cogs/admin.py:78: 📊 -> title="📊 Panel de Estado — Ruki",
+cogs/admin.py:82: 🏠`` -> embed.add_field(name="🏠 Servidores", value=f"`{guilds_count}`", inline=True)
+cogs/admin.py:83: 👥`` -> embed.add_field(name="👥 Usuarios (DB)", value=f"`{total_users}`", inline=True)
+cogs/admin.py:84: ⏱`` -> embed.add_field(name="⏱️ Uptime", value=f"`{uptime}`", inline=True)
+cogs/admin.py:85: 📡`` -> embed.add_field(name="📡 Latencia", value=f"`{latency}ms`", inline=True)
+cogs/admin.py:86: 🐍`` -> embed.add_field(name="🐍 Python", value=f"`{platform.python_version()}`", inline=True)
+cogs/admin.py:87: 📦`` -> embed.add_field(name="📦 discord.py", value=f"`{discord.__version__}`", inline=True)
+cogs/admin.py:89: `` -> cogs_loaded = ", ".join(f"`{name}`" for name in self.bot.cogs) or "Ninguno"
+cogs/admin.py:90: 🧩 -> embed.add_field(name="🧩 Cogs cargados", value=cogs_loaded, inline=False)
+cogs/admin.py:101: `` -> available = ", ".join(f"`{m}`" for m in MOODS.keys())
+cogs/admin.py:108: `` -> available = ", ".join(f"`{m}`" for m in MOODS.keys())
+cogs/admin.py:110: `` -> embed=error_embed(f"Humor `{mood}` no existe. Opciones:\n{available}")
+cogs/admin.py:115: 😐 -> emoji = mood_info.get("emoji", "😐")
+cogs/admin.py:118: 🎭 -> title=f"🎭 Humor actualizado {emoji}",
+cogs/admin.py:119: 👀 -> description=f"Humor de Ruki cambiado a: **{mood.capitalize()}** {emoji}\n\n*Cambio de personalidad forzado... eso es ético, ¿no? 👀*",
+cogs/admin.py:131: 💀 -> return await ctx.send(embed=error_embed("¿En qué canal? Menciónalo 💀"))
+cogs/admin.py:133: 💀 -> return await ctx.send(embed=error_embed("¿Qué quieres que diga? No soy adivina 💀"))
+cogs/admin.py:145: 📨 -> title="📨 Mensaje enviado",
+cogs/admin.py:146: ✨ -> description=f"Mensaje enviado a {channel.mention} ✨",
+cogs/admin.py:152: 😤 -> await ctx.send(embed=error_embed(f"No tengo permisos para enviar mensajes en {channel.mention} 😤"))
+cogs/admin.py:163: 💀 -> return await ctx.send(embed=error_embed("¿Cuántos mensajes? Dame un número 💀"))
+cogs/admin.py:166: 😤 -> return await ctx.send(embed=error_embed("Tiene que ser entre 1 y 100 mensajes. No te pases 😤"))
+cogs/admin.py:171: 🗑 -> title="🗑️ Confirmar limpieza",
+cogs/admin.py:174: ✅❌ -> f"Reacciona con ✅ para confirmar o ❌ para cancelar.\n"
+cogs/admin.py:180: ✅ -> await confirm_msg.add_reaction("✅")
+cogs/admin.py:181: ❌ -> await confirm_msg.add_reaction("❌")
+cogs/admin.py:186: ✅❌ -> and str(reaction.emoji) in ("✅", "❌")
+cogs/admin.py:193: ✅ -> if str(reaction.emoji) == "✅":
+cogs/admin.py:198: 🗑 -> title="🗑️ Limpieza completada",
+cogs/admin.py:199: ✨💨 -> description=f"Se eliminaron **{len(deleted) - 1}** mensajes. Puf, desaparecidos ✨💨",
+cogs/admin.py:208: 🗑 -> title="🗑️ Limpieza cancelada",
+cogs/admin.py:209: 👀 -> description="Okay, no borro nada. Los mensajes viven otro día 👀",
+cogs/admin.py:216: ⏰ -> title="⏰ Tiempo agotado",
+cogs/admin.py:217: 💤 -> description="No respondiste a tiempo. Limpieza cancelada 💤",
+cogs/admin.py:229: 👀 -> embed=error_embed("Solo mi creador puede hacer eso. Tú no eres mi creador... ¿o sí? 👀")
+cogs/admin.py:234: 💀 -> embed=error_embed(f"Lol, no tienes permisos para eso. Nice try tho 💀\n*Falta: {missing}*")
+cogs/admin.py:239: 😤 -> embed=error_embed(f"Yo tampoco tengo permisos para eso... dile al admin 😤\n*Falta: {missing}*")
+cogs/admin.py:243: 😤 -> embed=error_embed(f"Tranqui, respira. Espera {error.retry_after:.1f}s más 😤"),
+cogs/admin.py:248: 💀 -> embed=error_embed("Te falta algo... como argumentos. Y quizás sentido común 💀")
+cogs/admin.py:252: ✨ -> embed=error_embed("Eso no es un argumento válido. Inténtalo de nuevo, pero mejor esta vez ✨")
+cogs/admin.py:256: 👀 -> embed=error_embed("Ese canal no existe. ¿Te lo inventaste? 👀")
+cogs/entertainment.py:2: 🎲 -> 🎲 Entertainment Cog — Comandos de diversión con la personalidad de Ruki.
+cogs/entertainment.py:30: 💀 -> return await ctx.send(embed=error_embed("Un dado de menos de 2 caras... ¿eso es un papel? 💀"))
+cogs/entertainment.py:32: 💀 -> return await ctx.send(embed=error_embed("Más de 1000 caras... ¿estás tirando un globo terráqueo? 💀"))
+cogs/entertainment.py:38: 💀 -> comment = "Oof, eso dolió 💀 Mínimo posible. RIP."
+cogs/entertainment.py:40: ✨👀 -> comment = "¡ÉPICO! ✨ ¡Resultado máximo! ¿Hiciste trampa? 👀"
+cogs/entertainment.py:42: 😤 -> comment = "Meh... casi tan bajo como mis expectativas sobre ti 😤"
+cogs/entertainment.py:44: ✨ -> comment = "¡Nada mal! Casi impresionante. *Casi.* ✨"
+cogs/entertainment.py:47: 💀 -> "Normal. Como tú. Sin ofender... bueno, un poco sí 💀",
+cogs/entertainment.py:48: 👀 -> "Podría ser peor. También podría ser mejor. La vida, ¿no? 👀",
+cogs/entertainment.py:49: ✨ -> "Meh, resultado del montón. Siguiente. ✨",
+cogs/entertainment.py:50: 😤 -> "Ni fu ni fa. Como tu suerte en general 😤",
+cogs/entertainment.py:54: 🎲 -> title="🎲 Tirada de dado",
+cogs/entertainment.py:71: 💀 -> return await ctx.send(embed=error_embed("¿Me preguntas... nada? Necesito una pregunta, genio 💀"))
+cogs/entertainment.py:76: 🔮 -> title="🔮 La Bola Mágica de Ruki",
+cogs/entertainment.py:80: 🔮 -> f"🔮 **{response}**"
+cogs/entertainment.py:98: 😤💤 -> time_comment = "Son las **{}:{}** de la madrugada. SÍ, a mimir. AHORA. 😤💤".format(
+cogs/entertainment.py:102: ☀ -> time_comment = "Es de mañana... ¿ya quieres dormir? Acabas de despertar (probablemente) ☀️"
+cogs/entertainment.py:104: 👀 -> time_comment = "Es plena tarde. Aguanta un poco más, campeón 👀"
+cogs/entertainment.py:106: 🫡 -> time_comment = "Todavía es temprano... pero respeto tu energía de abuelito 🫡"
+cogs/entertainment.py:108: 🌙 -> time_comment = "Ya es de noche. Mimir es una opción válida. *Quizás.* 🌙"
+cogs/entertainment.py:111: 😴 -> title="😴 ¿Hora de mimir?",
+cogs/entertainment.py:115: 💤 -> f"💤 **{response}**"
+cogs/entertainment.py:130: 😐 -> mood_info = MOODS.get(mood_name, MOODS.get("neutral", {"emoji": "😐", "description": "Normal..."}))
+cogs/entertainment.py:131: 😐 -> emoji = mood_info.get("emoji", "😐")
+cogs/entertainment.py:137: 😤😊 -> bar = "😤" + "▰" * filled + "▱" * (10 - filled) + "😊"
+cogs/entertainment.py:164: 😤✨ -> response = "Ya estoy bien, pesado 😤... pero gracias ✨"
+cogs/entertainment.py:166: 👀 -> response = "Hmm... eso ayudó un poco, supongo 👀"
+cogs/entertainment.py:168: 💀 -> response = "Okay... quizás sonreí un poco. QUIZÁS. 💀"
+cogs/entertainment.py:170: 😤✨ -> response = "No me vas a comprar con amabilidad... *se calma un poco* 😤✨"
+cogs/entertainment.py:173: 💖 -> title="💖 Intento de ánimo",
+cogs/entertainment.py:189: 🪙 -> msg = await ctx.send("🪙 *Ruki lanza la moneda al aire...*")
+cogs/entertainment.py:193: 👑✖ -> emoji = "👑" if result == "Cara" else "✖️"
+cogs/entertainment.py:197: 💀 -> "¡Cara! Como la que pones cuando pierdes 💀",
+cogs/entertainment.py:198: ✨ -> "¡Cara! La suerte te sonríe... por ahora ✨",
+cogs/entertainment.py:199: 👀 -> "Cara. Interesante. *Anota en su libreta digital* 👀",
+cogs/entertainment.py:202: 💀 -> "¡Cruz! Eso fue anticlimax total 💀",
+cogs/entertainment.py:203: ✨ -> "Cruz. Reza lo que sepas... o no, da igual ✨",
+cogs/entertainment.py:204: 😤 -> "¡Cruz! El destino ha hablado. Y no te quiere mucho 😤",
+cogs/entertainment.py:211: 🪙 -> title="🪙 Lanzamiento de moneda",
+cogs/entertainment.py:232: 😤 -> embed=error_embed(f"Tranqui, respira. Espera {error.retry_after:.1f}s más 😤"),
+cogs/entertainment.py:236: ✨ -> await ctx.send(embed=error_embed("Eso no es un argumento válido. Inténtalo de nuevo, pero mejor esta vez ✨"))
+cogs/personality.py:2: 🎭 -> 🎭 Personality Cog — El alma de DiDo.
+cogs/personality.py:96: 😐 -> mood_emoji = mood_info.get("emoji", "😐")
+cogs/personality.py:129: ❌ -> print(f"❌ Error llamando a la API de inferencia: {e}")
+cogs/personality.py:130: 💀 -> answer = "Genial, un error de API... justo lo que necesitaba para ignorar tu mensaje con una excusa técnica. 💀"
+cogs/profile.py:82: 😔`` -> embed = error_embed(f"No pude cargar el perfil 😔\n`{e}`")
+cogs/profile.py:99: 🗣 -> await ctx.send("No hay datos aún. ¡Hablen más! 🗣️")
+cogs/profile.py:103: 🥇🥈🥉 -> medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+cogs/profile.py:113: `` -> prefix = medals.get(idx, f"`#{idx:>2}`")
+cogs/profile.py:124: `` -> f"`#{invoker_rank:>2}` **{ctx.author.display_name}** — "
+cogs/profile.py:135: 😔`` -> embed = error_embed(f"Error al obtener el ranking 😔\n`{e}`")
+cogs/profile.py:154: 📊 -> f"📊 **{ctx.author.display_name}** • "
+cogs/profile.py:160: 😔`` -> embed = error_embed(f"No pude consultar tu nivel 😔\n`{e}`")
+cogs/roleplay.py:2: 🎭 -> 🎭 Roleplay Cog — Comandos de interacción social con narrativa y flair.
+cogs/roleplay.py:76: 💀 -> return await ctx.send(embed=error_embed("¿A quién quieres abrazar? Menciónalo, anda 💀"))
+cogs/roleplay.py:82: 🤗 -> emoji="🤗",
+cogs/roleplay.py:84: 💀 -> bot_response="Oh... *se sonroja digitalmente* ...no le digan a nadie 💀",
+cogs/roleplay.py:85: 🥺 -> self_response="Te abrazas a ti mismo... ¿Estás bien? ¿Necesitas hablar? 🥺",
+cogs/roleplay.py:95: 👢 -> return await ctx.send(embed=error_embed("¿A quién quieres patear? Necesito un objetivo 👢"))
+cogs/roleplay.py:101: 👢 -> emoji="👢",
+cogs/roleplay.py:103: 💀 -> bot_response="Intenta patearme. INTENTA. Soy un espíritu digital, genio 💀",
+cogs/roleplay.py:104: 💀 -> self_response="Te pateas a ti mismo... Eso es un nivel de autodestrucción que hasta yo respeto 💀",
+cogs/roleplay.py:114: ☕ -> return await ctx.send(embed=error_embed("¿Café para quién? No leo mentes... todavía ☕"))
+cogs/roleplay.py:120: ☕ -> emoji="☕",
+cogs/roleplay.py:122: ✨ -> bot_response="¿Café para mí? ...Okay, te caes un poco mejor ahora ✨",
+cogs/roleplay.py:123: ☕✨ -> self_response="Te preparas un café para ti... Autocuidado, respeto eso ☕✨",
+cogs/roleplay.py:133: 🍪 -> return await ctx.send(embed=error_embed("¿Galleta para quién? ¡Dime! 🍪"))
+cogs/roleplay.py:139: 🍪 -> emoji="🍪",
+cogs/roleplay.py:141: 💀🍪 -> bot_response="¿Una galleta? Para mí... *la acepta con desconfianza* ...está rica. NO DIGAS NADA 💀🍪",
+cogs/roleplay.py:142: 🍪 -> self_response="Te comes tu propia galleta. Al menos tienes buen gusto 🍪",
+cogs/roleplay.py:152: 💋 -> return await ctx.send(embed=error_embed("¿A quién quieres besar? Necesito saberlo para juzgarte 💋"))
+cogs/roleplay.py:158: 💋 -> emoji="💋",
+cogs/roleplay.py:160: 💀✨ -> bot_response="¡¿QUÉ?! Esto... esto no estaba en mi programación... *explota en píxeles* 💀✨",
+cogs/roleplay.py:161: 💀 -> self_response="Te besas a ti mismo... Okay, eso fue raro hasta para mí 💀",
+cogs/roleplay.py:171: 💀 -> return await ctx.send(embed=error_embed("Necesito dos personas para shippear. Menciona a ambas 💀"))
+cogs/roleplay.py:183: 💔 -> bar_emoji = "💔"
+cogs/roleplay.py:184: 💀 -> comment = "Oof... esto es más frío que mi corazón digital 💀"
+cogs/roleplay.py:186: 💛 -> bar_emoji = "💛"
+cogs/roleplay.py:187: 👀 -> comment = "Ehh... hay potencial si entrecierras mucho los ojos 👀"
+cogs/roleplay.py:189: 🧡 -> bar_emoji = "🧡"
+cogs/roleplay.py:190: ✨ -> comment = "Ni fu ni fa. Como la mayoría de mis relaciones imaginarias ✨"
+cogs/roleplay.py:192: ❤🔥 -> bar_emoji = "❤️‍🔥"
+cogs/roleplay.py:193: 👀🔥 -> comment = "¡Oh! Aquí hay algo... 👀🔥"
+cogs/roleplay.py:195: 💕 -> bar_emoji = "💕"
+cogs/roleplay.py:196: 💕 -> comment = "¡CANON! Alguien escriba el fanfic YA 💕"
+cogs/roleplay.py:215: ⚔ -> return await ctx.send(embed=error_embed("¿Duelo contra quién? ¿Contra el aire? Menciona a alguien ⚔️"))
+cogs/roleplay.py:218: 💀 -> return await ctx.send(embed=error_embed("¿Un duelo contra ti mismo? Eso es depresión con pasos extra 💀"))
+cogs/roleplay.py:226: ⚔ -> title="⚔️ ¿¡Un duelo!?",
+cogs/roleplay.py:227: 💀 -> description="Lol, ¿quieres pelear CONMIGO? Soy literalmente inmortal... pero bueno 💀",
+cogs/roleplay.py:236: 😤 -> result_text = f"**{author.display_name}** sacó **{user_roll}** vs Ruki con **{ruki_roll}**.\n\n¡¿CÓMO?! ...Esto no debería ser posible. Tuviste suerte. MUCHA suerte 😤"
+cogs/roleplay.py:239: 💀✨ -> result_text = f"**{author.display_name}** sacó **{user_roll}** vs Ruki con **{ruki_roll}**.\n\nObviamente gané. ¿Qué esperabas? Soy Ruki 💀✨"
+cogs/roleplay.py:260: 🎲 -> f"🎲 **{author.display_name}**: {author_roll}  vs  **{target.display_name}**: {target_roll}\n\n"
+cogs/roleplay.py:262: 🏆 -> f"🏆 ¡**{winner.display_name}** gana el duelo!"
+cogs/roleplay.py:290: 😤 -> embed=error_embed(f"Tranqui, respira. Espera {error.retry_after:.1f}s más 😤"),
+cogs/roleplay.py:294: 👀 -> await ctx.send(embed=error_embed("No encontré a esa persona. ¿Existe siquiera? 👀"))
+cogs/roleplay.py:296: 💀 -> await ctx.send(embed=error_embed("Te falta algo... como argumentos. Y quizás sentido común 💀"))
+cogs/roleplay.py:298: ✨ -> await ctx.send(embed=error_embed("Eso no es un argumento válido. Inténtalo de nuevo, pero mejor esta vez ✨"))
